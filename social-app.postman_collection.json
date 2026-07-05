@@ -1,9 +1,9 @@
 {
   "info": {
-    "_postman_id": "413234bd-f332-490b-ae3f-d3d2793c9293",
-    "name": "social-shoura",
+    "_postman_id": "fee7e0dc-9057-487a-a238-4171657894eb",
+    "name": "social-app",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
-    "_exporter_id": "43093003"
+    "_exporter_id": "43796145"
   },
   "item": [
     {
@@ -16,7 +16,7 @@
             "header": [],
             "body": {
               "mode": "raw",
-              "raw": "{\n    \"userName\":\"nagy\",\n    \"email\":\"najy10710@gmail.com\",\n    \"password\":\"ka3bora@123AA\",\n    \"phoneNumber\":\"01026077687\"\n}",
+              "raw": "{\n    \"userName\":\"abdelrhman\",\n    \"email\":\"abdonakib77@gmail.com\",\n    \"password\":\"ka3bora@123AB\",\n    \"phoneNumber\":\"01280466452\"\n}",
               "options": {
                 "raw": {
                   "language": "json"
@@ -44,7 +44,7 @@
             "header": [],
             "body": {
               "mode": "raw",
-              "raw": "{\n    \"email\":\"najy10710@gmail.com\",\n    \"otp\":\"1239593\"\n\n}",
+              "raw": "{\n    \"email\":\"abdonakib77@gmail.com\",\n    \"otp\":\"1162224\"\n\n}",
               "options": {
                 "raw": {
                   "language": "json"
@@ -72,7 +72,7 @@
             "header": [],
             "body": {
               "mode": "raw",
-              "raw": "{\n    \"email\":\"nagytab123@gmail.com\"\n}",
+              "raw": "{\n    \"email\":\"abdonakib77@gmail.com\"\n}",
               "options": {
                 "raw": {
                   "language": "json"
@@ -100,7 +100,7 @@
             "header": [],
             "body": {
               "mode": "raw",
-              "raw": "{\n    \"email\":\"nagytab123@gmail.com\",\n    \"otp\":\"1253115\",\n    \"newPassword\":\"ka3bora@123AAA\"\n}",
+              "raw": "{\n    \"email\":\"abdonakib77@gmail.com\",\n    \"otp\":\"990566\",\n    \"newPassword\":\"ka3bora@123AAA\"\n}",
               "options": {
                 "raw": {
                   "language": "json"
@@ -128,7 +128,7 @@
             "header": [],
             "body": {
               "mode": "raw",
-              "raw": "{\n    \"email\": \"nagytab123@gmail.com\",\n    \"password\":\"ka3bora@123AA\"\n}",
+              "raw": "{\n    \"email\": \"abdonakib77@gmail.com\",\n    \"password\":\"ka3bora@123AAA\"\n}",
               "options": {
                 "raw": {
                   "language": "json"
@@ -158,10 +158,16 @@
           "name": "create post",
           "request": {
             "method": "POST",
-            "header": [],
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6ImFiZG9uYWtpYjc3QGdtYWlsLmNvbSIsInN1YiI6IjZhNDk4MTkzNGE5MmIwYmIzNmZkNGVjYiIsImp0aSI6IjE0MWRiMzcwZDg4NzMyM2VlM2M2IiwiaWF0IjoxNzgzMjA1MjY0LCJleHAiOjE3ODMyMTcyNjR9.lMiDoQgeqDu5eSHfAEhAAoMBiK9Rm0yfjx62epAhcWU",
+                "type": "text"
+              }
+            ],
             "body": {
               "mode": "raw",
-              "raw": "{\n    \"attatchment\":[\"t\",\"p\"]\n}",
+              "raw": "{\n  \"content\": \"welcome social app\"\n}",
               "options": {
                 "raw": {
                   "language": "json"
@@ -186,10 +192,16 @@
           "name": "add reaction",
           "request": {
             "method": "POST",
-            "header": [],
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6ImFiZG9uYWtpYjc3QGdtYWlsLmNvbSIsInN1YiI6IjZhNDk4MTkzNGE5MmIwYmIzNmZkNGVjYiIsImp0aSI6IjE0MWRiMzcwZDg4NzMyM2VlM2M2IiwiaWF0IjoxNzgzMjA1MjY0LCJleHAiOjE3ODMyMTcyNjR9.lMiDoQgeqDu5eSHfAEhAAoMBiK9Rm0yfjx62epAhcWU",
+                "type": "text"
+              }
+            ],
             "body": {
               "mode": "raw",
-              "raw": "{\n    \"postId\":\"69e7774b64b739d4474dac38\",\n    \"reaction\": \"3\"\n}",
+              "raw": "{\n    \"postId\":\"6a4990a3a7ff4615b00e7d25\",\n    \"reaction\": \"3\"\n}",
               "options": {
                 "raw": {
                   "language": "json"
@@ -222,7 +234,7 @@
             "header": [],
             "body": {
               "mode": "raw",
-              "raw": "{\n    \"content\":\"1\",\n    \"attatchment\":\"url1\"\n}",
+              "raw": "{\n    \"content\":\"1.1\",\n    \"attatchment\":\"url1\"\n}",
               "options": {
                 "raw": {
                   "language": "json"
@@ -230,14 +242,14 @@
               }
             },
             "url": {
-              "raw": "localhost:3000/post/69e7774b64b739d4474dac38/comment",
+              "raw": "localhost:3000/post/6a4990a3a7ff4615b00e7d25/comment",
               "host": [
                 "localhost"
               ],
               "port": "3000",
               "path": [
                 "post",
-                "69e7774b64b739d4474dac38",
+                "6a4990a3a7ff4615b00e7d25",
                 "comment"
               ]
             }
@@ -248,10 +260,16 @@
           "name": "add reaction to comment",
           "request": {
             "method": "POST",
-            "header": [],
+            "header": [
+              {
+                "key": "",
+                "value": "",
+                "type": "text"
+              }
+            ],
             "body": {
               "mode": "raw",
-              "raw": "{\n    \"id\":\"69ea54223b6dfd38ec3df06b\",\n    \"reaction\":4\n}",
+              "raw": "{\n    \"id\":\"6a49932fa7ff4615b00e7d28\",\n    \"reaction\":4\n}",
               "options": {
                 "raw": {
                   "language": "json"
@@ -274,18 +292,30 @@
         },
         {
           "name": "get all comments",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
           "request": {
             "method": "GET",
             "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
             "url": {
-              "raw": "localhost:3000/comment/69e7774b64b739d4474dac38",
+              "raw": "localhost:3000/comment/6a4990a3a7ff4615b00e7d25",
               "host": [
                 "localhost"
               ],
               "port": "3000",
               "path": [
                 "comment",
-                "69e7774b64b739d4474dac38"
+                "6a4990a3a7ff4615b00e7d25"
               ]
             }
           },
@@ -298,17 +328,17 @@
             "header": [],
             "body": {
               "mode": "raw",
-              "raw": "{\n    \"content\":\"1.1\",\n    \"attatchment\":\"url1\"\n}"
+              "raw": "{\n    \"content\":\"1.1\"\n}"
             },
             "url": {
-              "raw": "localhost:3000/comment/69efa8d6727cbf0a277fa678",
+              "raw": "localhost:3000/comment/6a49959ca7ff4615b00e7d2a",
               "host": [
                 "localhost"
               ],
               "port": "3000",
               "path": [
                 "comment",
-                "69efa8d6727cbf0a277fa678"
+                "6a49959ca7ff4615b00e7d2a"
               ]
             }
           },
@@ -326,17 +356,17 @@
             "header": [],
             "body": {
               "mode": "raw",
-              "raw": "{\n    \"email\":\"najy10710@gmail.com\",\n    \"otp\":\"1239593\"\n\n}"
+              "raw": "{\n    \"email\":\"abdonakib77@gmail.com\"\n    \"otp\":\"1239593\"\n\n}"
             },
             "url": {
-              "raw": "localhost:3000/request/69f0f20b3c96bc4add5c5166",
+              "raw": "localhost:3000/request/6a4981934a92b0bb36fd4ecb",
               "host": [
                 "localhost"
               ],
               "port": "3000",
               "path": [
                 "request",
-                "69f0f20b3c96bc4add5c5166"
+                "6a4981934a92b0bb36fd4ecb"
               ]
             }
           },
@@ -347,8 +377,17 @@
           "request": {
             "method": "POST",
             "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
             "url": {
-              "raw": "localhost:3000/request/accept/69fb2ebf916a31b72290154a",
+              "raw": "localhost:3000/request/accept/6a4997d1a7ff4615b00e7d2b",
               "host": [
                 "localhost"
               ],
@@ -356,7 +395,7 @@
               "path": [
                 "request",
                 "accept",
-                "69fb2ebf916a31b72290154a"
+                "6a4997d1a7ff4615b00e7d2b"
               ]
             }
           },
@@ -367,8 +406,17 @@
           "request": {
             "method": "DELETE",
             "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
             "url": {
-              "raw": "localhost:3000/request/decline/69fb29a4bc390e1124882994",
+              "raw": "localhost:3000/request/decline/6a4997d1a7ff4615b00e7d2b",
               "host": [
                 "localhost"
               ],
@@ -376,7 +424,7 @@
               "path": [
                 "request",
                 "decline",
-                "69fb29a4bc390e1124882994"
+                "6a4997d1a7ff4615b00e7d2b"
               ]
             }
           },
@@ -387,8 +435,17 @@
           "request": {
             "method": "DELETE",
             "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
             "url": {
-              "raw": "localhost:3000/request/remove/69f0f20b3c96bc4add5c5166",
+              "raw": "localhost:3000/request/remove/6a4997d1a7ff4615b00e7d2b",
               "host": [
                 "localhost"
               ],
@@ -396,7 +453,7 @@
               "path": [
                 "request",
                 "remove",
-                "69f0f20b3c96bc4add5c5166"
+                "6a4997d1a7ff4615b00e7d2b"
               ]
             }
           },
@@ -440,7 +497,7 @@
       "name": "user",
       "item": [
         {
-          "name": "upolad-profile-picture",
+          "name": "New Request",
           "request": {
             "method": "POST",
             "header": [],
@@ -450,8 +507,8 @@
                 {
                   "key": "profile-picture",
                   "type": "file",
-                  "uuid": "47c84003-751a-441e-8cc0-08c3dbb9ec95",
-                  "src": "/Users/nagy_00/Desktop/IMG_8240.jpg"
+                  "uuid": "6ea2fff5-4f3e-49c1-b92a-ac77ae514d77",
+                  "src": "/C:/Users/Abdelrahman Sayed/Videos/Red Dead Redemption 2/Red Dead Redemption 2 Screenshot 2022.11.07 - 10.05.11.57.png"
                 }
               ]
             },
